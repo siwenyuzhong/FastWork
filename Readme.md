@@ -15,7 +15,3 @@
 ![设置导航](https://github.com/siwenyuzhong/FastWork/blob/main/show/%E8%AE%BE%E7%BD%AE%E5%AF%BC%E8%88%AA.png)
 ![todoList](https://github.com/siwenyuzhong/FastWork/blob/main/show/todolist.png)
 ![todoList-1](https://github.com/siwenyuzhong/FastWork/blob/main/show/todolist-2.png)
-
-### 3、开源不易，打赏请看这👀
-<img src="https://github.com/siwenyuzhong/FastWork/blob/main/show/wechatPay.jpg" alt="Image text" style="width:300px;height:350px" />
-
